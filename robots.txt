@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iluminad212-cmd.github.io/nakaguro-lab-site/sitemap.xml

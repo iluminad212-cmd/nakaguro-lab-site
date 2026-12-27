@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>中黒のマクロミクロ何でも研究基地</title>
+    <link>https://iluminad212-cmd.github.io/nakaguro-lab-site/</link>
+    <description>好奇心で世界を動かせ！ 公開された研究と最新情報を、一次情報と写真やデータで確かめる記録。</description>
+    <language>ja</language>
+    <atom:link href="https://iluminad212-cmd.github.io/nakaguro-lab-site/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>人類は小さいランプが欲しかった</title>
+      <link>https://iluminad212-cmd.github.io/nakaguro-lab-site/posts/10-small-lamp/</link>
+      <guid isPermaLink="true">https://iluminad212-cmd.github.io/nakaguro-lab-site/posts/10-small-lamp/</guid>
+      <description>楽をしたい欲望から量子ビットまで。困りものを読み替える歴史。</description>
+      <category>物理・計算</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
